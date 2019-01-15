@@ -7,14 +7,14 @@ To Do:
 4. Groom out unnecessary features
 5. Normalize features by year
 
-* Features to add (priority order):
-  * Advanced stats (bball reference)
-  * Round of game
-  * MOV (margin of victory) (bball reference)
-  * Conference
-  * Result if played during regular season
-  * Distance from game
-  * Coach longevity
+Features to add (priority order):
+* Advanced stats (bball reference)
+* Round of game
+* MOV (margin of victory) (bball reference)
+* Conference
+* Result if played during regular season
+* Distance from game
+* Coach longevity
   
 
 Ambiguous
