@@ -21,6 +21,7 @@ Ambiguous
 * Conference tourney results
 * Polls over time
 * Winning streak going into tourney
+* Previous round results
 
 Undecided
 * Secondary tourney data
