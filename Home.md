@@ -1,12 +1,13 @@
 Welcome to the MarchMadness2019 wiki!
 
 To Do:
-[DONE] Update data files to correct directories/names
-Validate that size of test set/training set are as expected
-Figure out how submission/2019 needs to look
-Fix naming matching & gauge how many matches are getting lost
-Groom out unnecessary features
-Normalize features by year
+
+* [DONE] Update data files to correct directories/names
+* Validate that size of test set/training set are as expected
+* Figure out how submission/2019 needs to look
+* Fix naming matching & gauge how many matches are getting lost
+* Groom out unnecessary features
+* Normalize features by year
 
 Features to add (priority order):
 * Advanced stats (bball reference)
