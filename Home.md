@@ -6,13 +6,12 @@ To Do:
 * [DONE] Validate that size of test set/training set are as expected
 * Figure out how submission/2019 needs to look
 * Fix naming matching & gauge how many matches are getting lost
-* Groom out unnecessary features
 * Normalize features by year
 
 Features to add (priority order):
+* Bball reference SRS
 * Advanced stats (bball reference)
 * Round of game
-* MOV (margin of victory) (bball reference)
 * Conference
 * Result if played during regular season
 * Distance from game
