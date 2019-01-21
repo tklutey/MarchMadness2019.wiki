@@ -5,8 +5,8 @@ To Do:
 * [DONE] Update data files to correct directories/names
 * [DONE] Validate that size of test set/training set are as expected
 * Figure out how submission/2019 needs to look
-* Fix naming matching & gauge how many matches are getting lost
-* [Done] Normalize features by year
+* [DONE] Fix naming matching & gauge how many matches are getting lost
+* [DONE] Normalize features by year
 
 Features to add (priority order):
 * Bball reference SRS
