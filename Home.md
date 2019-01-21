@@ -10,9 +10,9 @@ To Do:
 
 Features to add (priority order):
 * [DONE] Bball reference SRS
+* Conference
 * Advanced stats (bball reference)
 * Round of game
-* Conference
 * Result if played during regular season
 * Distance from game
 * Coach longevity
