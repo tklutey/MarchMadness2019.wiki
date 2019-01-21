@@ -9,7 +9,7 @@ To Do:
 * [DONE] Normalize features by year
 
 Features to add (priority order):
-* Bball reference SRS
+* [DONE] Bball reference SRS
 * Advanced stats (bball reference)
 * Round of game
 * Conference
