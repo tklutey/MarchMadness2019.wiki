@@ -10,7 +10,7 @@ To Do:
 
 Features to add (priority order):
 * [DONE] Bball reference SRS
-* Conference
+* [DONE] Conference
 * Advanced stats (bball reference)
 * Round of game
 * Result if played during regular season
@@ -26,3 +26,5 @@ Ambiguous
 
 Undecided
 * Secondary tourney data
+
+EOE
