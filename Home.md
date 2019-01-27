@@ -16,6 +16,7 @@ Features to add (priority order):
 * Result if played during regular season
 * Distance from game
 * Coach longevity
+* 2018 results
   
 
 Ambiguous
